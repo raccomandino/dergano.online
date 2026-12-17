@@ -36,3 +36,32 @@
 		display: none;
 	}
 }
+
+/* Climate operation: animated flag (assets/js/hydrocode-flag.js) over the photo.
+   The gradient keeps the white text readable over the snow. */
+.hydrocode {
+	background: linear-gradient(90deg, rgba(4, 28, 58, 0.72) 0%, rgba(4, 28, 58, 0.55) 45%, rgba(4, 28, 58, 0.1) 75%), url(../img/bg-hydrocode.jpg) center / cover no-repeat #0b3a66;
+}
+
+.hydrocode-canvas {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: block;
+	pointer-events: none;
+}
+
+@media (max-width: 960px) {
+	.hydrocode {
+		padding-top: 400px;
+		background-image: linear-gradient(rgba(4, 28, 58, 0.1) 0, rgba(4, 28, 58, 0.6) 400px), url(../img/bg-hydrocode.jpg);
+	}
+}
+
+@media (max-width: 767px) {
+	.hydrocode {
+		padding-top: 320px;
+	}
+}
