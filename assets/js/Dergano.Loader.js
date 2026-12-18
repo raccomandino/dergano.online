@@ -17,7 +17,7 @@ var Loader = (function($) {
 		for(var i = 0; i < items.length; i++) {
 			
 			var imgLoad = new Image();
-			$(imgLoad).load(function() {
+			$(imgLoad).one('load error', function() { // a missing image must not block the site
 
 				updatePercent(callback);
 
